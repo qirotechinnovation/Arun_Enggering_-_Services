@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+    <rect width="200" height="80" fill="none" />
+    <path d="M25 40 L35 20 L45 40 L35 32 Z" fill="#009688"/>
+    <path d="M30 43 L35 35 L40 43 Z" fill="#FFC107"/>
+    <text x="55" y="47" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#006699" letter-spacing="1">ASTER</text>
+  </svg>

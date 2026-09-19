@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+    <rect width="200" height="80" fill="none" />
+    <path d="M20 25 L35 25 L40 55 L25 55 Z" fill="#993300"/>
+    <text x="50" y="48" font-family="sans-serif" font-size="20" font-weight="black" fill="#993300">ICICI Bank</text>
+  </svg>

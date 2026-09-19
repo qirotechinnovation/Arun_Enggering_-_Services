@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+    <rect width="200" height="80" fill="none" />
+    <path d="M30 15 L40 15 L40 55 L30 55 Z" fill="#111827"/>
+    <path d="M25 25 L45 25" stroke="#111827" stroke-width="3"/>
+    <text x="55" y="47" font-family="serif" font-size="16" font-weight="bold" fill="#111827">Govt Of India</text>
+  </svg>

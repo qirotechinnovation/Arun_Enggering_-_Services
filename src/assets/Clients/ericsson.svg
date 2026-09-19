@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+    <rect width="200" height="80" fill="none" />
+    <rect x="20" y="25" width="25" height="6" fill="#002561"/>
+    <rect x="20" y="37" width="25" height="6" fill="#002561"/>
+    <rect x="20" y="49" width="25" height="6" fill="#002561"/>
+    <text x="55" y="48" font-family="sans-serif" font-size="22" font-weight="black" fill="#002561">ERICSSON</text>
+  </svg>

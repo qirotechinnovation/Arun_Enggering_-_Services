@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+    <rect width="200" height="80" fill="none" />
+    <circle cx="35" cy="40" r="18" fill="#002147" stroke="#FFCC00" stroke-width="2"/>
+    <path d="M30 35 L40 35 L35 45 Z" fill="#FFCC00"/>
+    <text x="65" y="47" font-family="serif" font-size="20" font-weight="bold" fill="#002147">POLICE</text>
+  </svg>

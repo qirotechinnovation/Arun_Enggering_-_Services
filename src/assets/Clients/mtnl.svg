@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+    <rect width="200" height="80" fill="none" />
+    <circle cx="35" cy="40" r="18" fill="#006699"/>
+    <text x="65" y="48" font-family="sans-serif" font-size="26" font-weight="bold" fill="#006699">MTNL</text>
+  </svg>
