@@ -10,6 +10,7 @@ import FindRightSystem from '../components/about/FindRightSystem';
 import IndustrialApplications from '../components/about/IndustrialApplications';
 import BrandFamily from '../components/about/BrandFamily';
 import Capabilities from '../components/about/Capabilities';
+import TeamAndValues from '../components/about/TeamAndValues';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -50,6 +51,7 @@ const About = () => {
         <FindRightSystem />
         <IndustrialApplications />
         <BrandFamily />
+        <TeamAndValues />
         <Capabilities />
       </div>
     </PageTransition>

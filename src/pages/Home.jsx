@@ -7,6 +7,7 @@ import Products from '../components/home/Products';
 import Expertise from '../components/home/Expertise';
 import Clients from '../components/home/Clients';
 import Testimonials from '../components/home/Testimonials';
+import AwardsSection from '../components/home/AwardsSection';
 
 const Home = () => {
   return (
@@ -27,6 +28,9 @@ const Home = () => {
 
         {/* Services (Cards) */}
         <Expertise />
+
+        {/* Annual Service Leadership & Performance Awards */}
+        <AwardsSection />
 
         {/* Our Customers Logo Strip */}
         <Clients />

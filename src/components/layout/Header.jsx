@@ -121,20 +121,22 @@ const Header = () => {
           </div>
         </div>
 
-        {/* Mobile Drawer */}
+        {/* Mobile Left-to-Right Slide-in Menu */}
         <AnimatePresence>
           {isOpen && (
             <motion.div
-              initial={{ opacity: 0, height: 0 }}
-              animate={{ opacity: 1, height: 'auto' }}
-              exit={{ opacity: 0, height: 0 }}
-              className="lg:hidden w-full bg-[#0b1c33] border-t border-white/10 overflow-hidden shadow-xl"
+              initial={{ x: '-100%', opacity: 0 }}
+              animate={{ x: 0, opacity: 1 }}
+              exit={{ x: '-100%', opacity: 0 }}
+              transition={{ duration: 0.35, ease: 'easeInOut' }}
+              className="lg:hidden w-full bg-[#0b1c33] border-t border-white/10 shadow-xl"
             >
               <div className="py-4 px-6 flex flex-col gap-4 font-semibold text-white">
                 {navItems.map((item) => (
                   <Link 
                     key={item.path} 
                     to={item.path} 
+                    onClick={() => setIsOpen(false)}
                     className="py-2 border-b border-white/5 hover:text-[#E31E24] transition-colors text-base text-white normal-case"
                   >
                     {item.name.charAt(0).toUpperCase() + item.name.slice(1).toLowerCase()}
@@ -150,6 +152,7 @@ const Header = () => {
                   </a>
                   <Link
                     to="/contact"
+                    onClick={() => setIsOpen(false)}
                     className="w-full py-2.5 rounded-lg bg-[#E31E24] hover:bg-[#B81D24] text-white text-center flex items-center justify-center gap-2 font-bold transition-all text-base normal-case"
                   >
                     <Calendar className="w-4 h-4" />
