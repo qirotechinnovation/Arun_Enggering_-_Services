@@ -1,6 +1,6 @@
 import dgSalesImg from '../assets/Services/DG Sales.png';
 import dgRentalImg from '../assets/Services/DG Rental.png';
-import amcImg from '../assets/Services/AMC.png';
+import amcImg from '../assets/Services/AMC (Annual Maintenance).jpeg';
 import genServImg from '../assets/Services/Generator Servicing.png';
 import altRepImg from '../assets/Services/Alternator Repair.png';
 import towerServImg from '../assets/Services/Tower Services.png';

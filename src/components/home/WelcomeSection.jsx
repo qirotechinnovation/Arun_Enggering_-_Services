@@ -1,6 +1,6 @@
 import React, { useState, useLayoutEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import homeOverviewImg from '../../assets/About/home_overview.png';
+import homeOverviewImg from '../../assets/About/overview.jpg';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { gsap } from 'gsap';
 
@@ -92,11 +92,11 @@ const WelcomeSection = () => {
         </div>
 
         {/* Right Side: High-Resolution Industrial Image Column */}
-        <div className="lg:col-span-7 relative overflow-hidden min-h-[300px] lg:min-h-full">
+        <div className="lg:col-span-7 relative overflow-hidden min-h-[360px] sm:min-h-[420px] lg:min-h-full">
           <img
             src={homeOverviewImg}
-            alt="Arun Engineers and Services Workshop Team"
-            className="absolute inset-0 w-full h-full object-cover overview-bg-img"
+            alt="Arun Engineers and Services Team and Control Panel"
+            className="absolute inset-0 w-full h-full object-cover object-center overview-bg-img"
           />
           {/* Subtle dark vignette on right image edge */}
           <div className="absolute inset-0 bg-gradient-to-r from-black/20 via-transparent to-black/10 pointer-events-none" />
